@@ -1,0 +1,142 @@
+/* Casa Colina + Casa Onda · sites (04/12/2026) */
+.colina{--fundo:#F4F1E8;--alt:#E3E8DC;--esc:#2C3628;--acento:#A87A45;--acento-esc:#8E6535;--acento-l:#D9B07A;--apoio:#6F8068;--ink:#262B22;--mut:#5F6356;--linha:#DCD8CA}
+.onda{--fundo:#F5EEE2;--alt:#DDEDE8;--esc:#163F4F;--acento:#C8573A;--acento-esc:#A9452B;--acento-l:#F2A27F;--apoio:#2E7F7C;--ink:#17262C;--mut:#52605F;--linha:#DED4C2}
+:root{--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--mao:'Caveat','Segoe Print',cursive;--wrap:min(1160px,90vw);--r:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--fundo);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{width:var(--wrap);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:0}
+h1{font-size:clamp(2.6rem,6vw,5rem)}h2{font-size:clamp(2.1rem,4.2vw,3.4rem);color:var(--esc)}h3{font-size:1.55rem;color:var(--esc)}
+p{margin:0 0 1em}
+.k{display:block;font:700 .74rem/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--apoio);margin-bottom:14px}
+.mut{color:var(--mut)}
+section{padding:clamp(64px,9vw,112px) 0}
+.alt{background:var(--alt)}.esc{background:var(--esc);color:var(--fundo)}.esc h2,.esc h3{color:var(--fundo)}.esc .k{color:var(--acento-l)}.esc .mut{color:rgba(255,255,255,.75)}
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 .95rem/1 var(--sans);text-decoration:none;padding:17px 26px;border-radius:999px;background:var(--acento);color:#fff;border:2px solid var(--acento);transition:background .2s}
+.btn:hover{background:var(--acento-esc);border-color:var(--acento-esc)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.out{background:transparent;color:inherit;border-color:currentColor}.btn.out:hover{background:rgba(255,255,255,.12)}
+.btn.peq{padding:11px 18px;font-size:.85rem}
+.btn.grande{padding:21px 34px;font-size:1.05rem}
+/* topo */
+.mast{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fundo) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.mast .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.marca{display:flex;flex-direction:column;gap:5px;text-decoration:none;color:var(--esc)}
+.marca svg{height:26px;width:auto}.marca span{font:700 .6rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+.mast nav{display:flex;gap:24px;margin-left:auto;font:600 .88rem var(--sans)}.mast nav a{text-decoration:none;color:var(--mut)}.mast nav a:hover{color:var(--esc)}
+/* abertura */
+.hero{position:relative;min-height:min(88vh,860px);display:flex;align-items:flex-end;color:#fff;padding:0 0 clamp(48px,8vw,96px)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.08) 35%,rgba(0,0,0,.68) 100%)}
+.hero .wrap{position:relative;z-index:2}.hero .k{color:#fff;opacity:.9}
+.hero h1{max-width:15ch}.hero p{max-width:52ch;font-size:1.12rem;margin:22px 0 30px;opacity:.95}
+.bts{display:flex;gap:14px;flex-wrap:wrap}
+.credito-hero{position:absolute;right:16px;bottom:10px;z-index:2;font-size:.7rem;color:rgba(255,255,255,.75)}
+.credito-hero a{color:inherit}
+/* números */
+.faixa{background:var(--esc);color:var(--fundo)}
+.faixa .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px 0}
+.faixa b{display:block;font:500 1.9rem/1.1 var(--serif)}.faixa span{font-size:.86rem;opacity:.78}
+/* a casa */
+.duo{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(36px,6vw,80px);align-items:center}
+.duo h2{margin-bottom:22px}
+.itens{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--linha)}
+.itens li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--linha)}
+.itens b{font-weight:700;color:var(--esc)}
+.colagem{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:clamp(420px,46vw,580px)}
+.colagem img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}.colagem img:first-child{grid-row:span 2}
+/* experiências */
+.cab{max-width:680px;margin-bottom:44px}.cab h2{margin-bottom:16px}
+.exp{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.exp figure{margin:0}.exp img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.exp figcaption{padding:14px 2px 0}.exp b{display:block;font:600 1.05rem var(--sans);color:var(--esc)}.exp span{font-size:.95rem;color:var(--mut)}
+/* cidade */
+.cidade{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.lugar{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--linha);display:flex;flex-direction:column}
+.lugar .ft{position:relative;aspect-ratio:3/2;overflow:hidden}.lugar .ft img{width:100%;height:100%;object-fit:cover}
+.lugar .tx{padding:18px 20px 16px;display:flex;flex-direction:column;flex:1}
+.lugar h3{font-size:1.4rem;margin-bottom:6px}.lugar p{font-size:.95rem;color:var(--mut);margin:0 0 12px}
+.lugar small{margin-top:auto;font-size:.7rem;color:#8a8a80;line-height:1.4}.lugar small a{color:inherit}
+.lugar.grande{grid-column:span 2}.lugar.grande .ft{aspect-ratio:3.05/1}
+/* avaliações */
+.nota{display:flex;align-items:center;gap:22px;margin-bottom:28px}
+.nota b{font:500 4.6rem/1 var(--serif);color:var(--esc)}.nota .est{color:var(--acento);letter-spacing:.12em;font-size:1.2rem}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:40px}
+.cats div{border-top:2px solid var(--esc);padding-top:10px;font-size:.88rem;color:var(--mut)}.cats b{display:block;font:500 1.7rem/1.1 var(--serif);color:var(--esc)}
+.deps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dep{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:26px}
+.dep p{font:italic 500 1.32rem/1.35 var(--serif);color:var(--esc);margin-bottom:14px}.dep span{font-size:.86rem;color:var(--mut)}
+/* chegar */
+.foto-r{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:var(--r)}
+.lista{list-style:none;padding:0;margin:26px 0 0}
+.lista li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:12px 0;border-top:1px solid rgba(255,255,255,.18)}
+.lista i{font:italic 500 1.35rem/1.2 var(--serif);color:var(--acento-l)}
+/* reservar */
+.reserva{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.cta{background:var(--esc);color:var(--fundo);border-radius:22px;padding:clamp(32px,5vw,56px);position:relative;overflow:hidden}
+.cta h2{color:var(--fundo);margin-bottom:16px}.cta p{opacity:.85;max-width:44ch}.cta .k{color:var(--acento-l)}
+.cta ul{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:8px}.cta li::before{content:"✓";color:var(--acento-l);font-weight:700;margin-right:10px}
+.bilhete{position:relative;background:#FFFDF5;color:#23356F;padding:34px 32px 28px;border-radius:4px;transform:rotate(-1.6deg);
+  box-shadow:0 18px 40px rgba(0,0,0,.12),0 2px 6px rgba(0,0,0,.08);
+  background-image:repeating-linear-gradient(180deg,transparent 0 37px,rgba(35,53,111,.12) 37px 38px);background-position:0 22px;max-width:430px;justify-self:center}
+.bilhete::before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:28px;transform:translateX(-50%) rotate(2deg);background:rgba(217,176,122,.55);border-radius:2px}
+.bilhete p{font:500 1.75rem/38px var(--mao);margin:0}
+.bilhete .ass{display:block;text-align:right;margin-top:6px;font:600 1.75rem/38px var(--mao)}
+.bilhete a{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font:600 1.7rem/1 var(--mao);color:#1F7A4D;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+.bilhete a svg{width:22px;height:22px}
+/* dúvidas */
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid var(--linha);padding:18px 0}
+.faq summary{cursor:pointer;font:600 1.06rem var(--sans);color:var(--esc);list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--acento)}.faq details[open] summary::after{content:"–"}
+.faq p{margin:12px 0 0;color:var(--mut)}
+/* instagram */
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:30px}.ig img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.ig-top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+/* casa irmã (discreta) */
+.irma{padding:34px 0;border-top:1px solid var(--linha)}
+.irma .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.irma p{margin:0;font:italic 500 1.35rem/1.3 var(--serif);color:var(--mut)}.irma p b{font-style:normal;font-weight:600;color:var(--esc)}
+.irma a{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font:600 .86rem var(--sans);color:var(--mut);border:1px solid var(--linha);border-radius:999px;padding:6px 16px 6px 6px}
+.irma a:hover{color:var(--esc);border-color:var(--esc)}
+.irma a img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+/* rodapé */
+footer{background:var(--esc);color:rgba(255,255,255,.8);padding:56px 0 30px;font-size:.92rem}
+footer .g{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px}
+footer .marca{color:var(--fundo)}footer .marca svg{height:30px}footer .marca span{color:rgba(255,255,255,.6)}
+footer h4{font:700 .72rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--acento-l);margin:0 0 12px}
+footer a{display:block;text-decoration:none;margin-bottom:6px}footer a:hover{color:#fff}
+footer .base{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:.78rem;color:rgba(255,255,255,.6)}
+footer .cred{font-size:.72rem;color:rgba(255,255,255,.55);margin-top:20px;line-height:1.5}footer .cred a{display:inline;margin:0}
+.flut{display:none}
+@media (max-width:900px){
+  .mast nav{display:none}.mast .btn{margin-left:auto}
+  .faixa .wrap{grid-template-columns:repeat(2,1fr)}
+  .duo,.reserva{grid-template-columns:1fr}
+  .exp,.cidade,.deps{grid-template-columns:1fr 1fr}.lugar.grande{grid-column:span 2}
+  .cats{grid-template-columns:repeat(3,1fr)}.ig{grid-template-columns:repeat(3,1fr)}
+  footer .g{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}.mast .wrap{height:62px}.marca svg{height:21px}.mast .btn{display:none}
+  .exp,.cidade,.deps{grid-template-columns:1fr}.lugar.grande{grid-column:auto}.lugar.grande .ft{aspect-ratio:3/2}
+  .colagem{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto}.colagem img{aspect-ratio:1}.colagem img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}
+  .hero{min-height:82vh}.btn.grande{width:100%;justify-content:center}
+  .bilhete p,.bilhete .ass{font-size:1.55rem}
+  .flut{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:30;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  footer{padding-bottom:96px}
+}
+/* página inicial: as duas casas */
+.duas{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.metade{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;text-decoration:none;overflow:hidden;padding:60px 6vw}
+.metade>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.metade:hover>img{transform:scale(1.04)}
+.metade::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.15) 45%,rgba(0,0,0,.6))}
+.metade>*:not(img){position:relative;z-index:2}
+.metade .lg{height:clamp(130px,17vw,220px);width:auto;max-width:80%;color:#fff}
+.metade p{font:italic 500 clamp(1.4rem,2.4vw,2rem)/1.2 var(--serif);margin:28px 0 26px}
+.metade .btn{background:#fff;color:var(--esc);border-color:#fff}
+.rodape-duas{position:fixed;left:0;right:0;bottom:0;text-align:center;font:600 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);padding:12px;z-index:5;pointer-events:none}
+@media (max-width:760px){.duas{grid-template-columns:1fr}.metade{min-height:72vh}.rodape-duas{display:none}}

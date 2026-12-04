@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# prévia: liberar só depois da aprovação e do domínio
